@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039072220135",
+    "project_id": "listifyyy-4a4b0",
+    "storage_bucket": "listifyyy-4a4b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039072220135:android:72f838617208fe10b66342",
+        "android_client_info": {
+          "package_name": "com.example.listify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG8jduCX_nvJ5-e-LykaLSkMZ0iEq5GXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
